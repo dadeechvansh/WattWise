@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/*.csv
+data/*.FAKE
+results/model.joblib
+results/live_*.csv
+results/*.tmp

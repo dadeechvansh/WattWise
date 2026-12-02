@@ -1,0 +1,80 @@
+{
+  "data_file": "train.csv",
+  "sha256": "a161537ff06230a50c2d2272e026641c4cbbbadc938af28406b3d6881162b32c",
+  "fake_data": false,
+  "rows": 1641841,
+  "buildings": 200,
+  "dates": [
+    "2016-01-01 00:00:00",
+    "2016-12-31 23:00:00"
+  ],
+  "split": {
+    "train_until": "2016-09-15 05:00:00",
+    "validation_until": "2016-11-09 08:00:00"
+  },
+  "test_anomaly_rate": 0.020343042728103115,
+  "threshold": 0.8877673799930826,
+  "results": {
+    "predict 'all normal'": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "avg_precision": null,
+      "accuracy": 0.9796569572718968,
+      "flagged": 0,
+      "actual": 5011,
+      "true_pos": 0,
+      "false_pos": 0,
+      "false_neg": 5011
+    },
+    "WattWise 1.0 (Isolation Forest)": {
+      "precision": 0.06474267529902338,
+      "recall": 0.5887048493314707,
+      "f1": 0.11665612148054413,
+      "avg_precision": 0.12776475765897483,
+      "accuracy": 0.8186298589262153,
+      "flagged": 45565,
+      "actual": 5011,
+      "true_pos": 2950,
+      "false_pos": 42615,
+      "false_neg": 2061
+    },
+    "WattWise (new)": {
+      "precision": 0.695675105485232,
+      "recall": 0.5264418279784474,
+      "f1": 0.599341133704419,
+      "avg_precision": 0.610170072483657,
+      "accuracy": 0.9856815183192936,
+      "flagged": 3792,
+      "actual": 5011,
+      "true_pos": 2638,
+      "false_pos": 1154,
+      "false_neg": 2373
+    }
+  },
+  "events": {
+    "real_episodes": 424,
+    "episodes_caught": 254,
+    "episode_recall": 0.5990566037735849,
+    "alerts": 705,
+    "alerts_that_were_real": 264,
+    "alert_precision": 0.37446808510638296
+  },
+  "waste": {
+    "kwh": 24963.843500000003,
+    "inr": 199710.74800000002,
+    "tariff": 8.0
+  },
+  "importance": {
+    "is_flat": 0.1551,
+    "log_reading": 0.1061,
+    "building_level": 0.0925,
+    "change_1h": 0.0551,
+    "z_max_6": 0.0269,
+    "change_24h": 0.0254,
+    "z_std_6": 0.0219,
+    "change_168h": 0.0159,
+    "ratio_std_24": 0.0154,
+    "z": 0.0096
+  }
+}
