@@ -1,5 +1,7 @@
 # WattWise: AI-based energy consumption anomaly detection
 
+**Live demo:** https://watttwise.streamlit.app/
+
 A **software** project (no hardware built) that finds unusual hourly electricity readings in real building meter data
 (Kaggle LEAD, 200 buildings, 1.64 million readings) and shows them in a Streamlit dashboard.
 
