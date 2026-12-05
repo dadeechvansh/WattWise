@@ -37,7 +37,7 @@ with overview:
     b.metric("Wasted energy found (test period)", f"{waste['kwh']:,.0f} kWh")
     c.metric("Estimated cost", f"Rs {waste['inr']:,.0f}", help=f"Assumes Rs {waste['tariff']}/kWh")
 
-    st.subheader("How well does it find anomalies?")
+    st.subheader("How well does it find anomalies? Vansh & Rajyavardhan")
     table = pd.DataFrame(summary["results"]).T[["precision", "recall", "f1", "avg_precision"]].round(3)
     st.dataframe(table, width="stretch")
     st.caption(f"Only {summary['test_anomaly_rate']:.1%} of test readings are anomalies, so a model that always says "
